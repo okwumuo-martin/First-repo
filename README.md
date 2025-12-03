@@ -1,2 +1,4 @@
 # First-repo
-My first repository
+# My first repository
+# This is for practise
+# There is really nothing serious to be seen here
